@@ -1,0 +1,17 @@
+[component]
+name = "xargs"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Build and execute command lines from standard input: quote-aware lexer, NUL/custom delimiters, batching (-n/-L/-s), per-line replacement, parallelism, GNU exit codes"
+upstream = ["findutils"]
+
+[contract]
+provides = ["xargs", "sigmaos-xargs", "command-batch-runner"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "32 tests green; differential vs findutils 4.10.0 xargs byte-identical stdout/stderr/rc across ~30 invocations"
+next_milestone = "ncurses-free prompt multiplexing under -P; streaming lexer for -L"

@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-xargs
+# STATUS — SigmaOS-xargs
 
 ## Maturity
 

@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-xargs
+# SigmaOS-xargs
 
 `xargs` builds and executes command lines from standard input — a faithful
 port of GNU findutils `xargs(1)` (4.10 semantics).

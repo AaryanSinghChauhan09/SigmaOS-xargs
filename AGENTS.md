@@ -1,4 +1,4 @@
-# AGENTS.md — xargs
+# AGENTS.md — SigmaOS-xargs
 
 ## Build & Test
 

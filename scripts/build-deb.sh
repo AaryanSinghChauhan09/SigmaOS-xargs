@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-xargs"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_xargs" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-xargs" \
         "${STAGE}/usr/bin/sigmaos-xargs"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-xargs/copyright"

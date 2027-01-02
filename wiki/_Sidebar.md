@@ -1,6 +1,7 @@
 ## SigmaOS-xargs
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-xargs — Development Plan
 - [xargs_Wiki](xargs_Wiki.md) — SigmaOS-xargs Component Wiki
 
 ## Fleet
